@@ -1,0 +1,12 @@
+{
+  "name": "codex-desktop-number-trace",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --no-warnings --test tests/*.test.mjs",
+    "test:desktop": "node --no-warnings --test tests/native-desktop.mjs"
+  }
+}

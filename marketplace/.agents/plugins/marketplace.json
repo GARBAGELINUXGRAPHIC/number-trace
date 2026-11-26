@@ -1,0 +1,20 @@
+{
+  "name": "number-trace-local",
+  "interface": {
+    "displayName": "Number Trace"
+  },
+  "plugins": [
+    {
+      "name": "number-trace",
+      "source": {
+        "source": "local",
+        "path": "./plugins/number-trace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

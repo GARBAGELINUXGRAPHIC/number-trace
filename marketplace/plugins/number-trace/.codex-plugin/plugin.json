@@ -1,0 +1,10 @@
+{
+  "name": "number-trace",
+  "version": "1.0.0",
+  "description": "Score one number trace from a fork every 16 tool calls.",
+  "interface": {
+    "displayName": "Number Trace",
+    "shortDescription": "Check the model fingerprint in a temporary chat fork",
+    "category": "Productivity"
+  }
+}

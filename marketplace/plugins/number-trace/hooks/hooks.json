@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node --no-warnings -e \"import(require('node:url').pathToFileURL(require('node:path').join(process.env.PLUGIN_ROOT||process.env.CODEX_PLUGIN_ROOT||process.env.CLAUDE_PLUGIN_ROOT,'src','hook.mjs')).href).then(m=>m.main())\"",
+            "timeout": 180
+          }
+        ]
+      }
+    ]
+  },
+  "description": "Count each tool invocation in its chat and run one trace at a configured interval."
+}
